@@ -1,0 +1,12 @@
+# 116 3-Bedroom Homes for Rent in Statesboro, GA (from $1,344)
+
+> 3-Bedroom Homes for Rent in Statesboro, GA: 116 listings, from $1,344. Median $1,750/mo. Prices in USD per month. Figures from active listings, without…
+
+## Key figures
+
+1. How many 3-bedroom homes for rent in Statesboro, GA are there? 116 active listings as of December 18, 2026, without duplicates.
+2. What is the median rent of 3-bedroom homes for rent in Statesboro, GA? There are 116 3-bedroom homes for rent in Statesboro, GA today. The median rent is $1,750 per month; 8 in 10 are between $1,500 and $2,150. Per sq ft: $1.25.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/statesboro-ga/3-bedrooms](https://www.aptologia.com/us/rent/statesboro-ga/3-bedrooms)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
