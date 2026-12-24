@@ -1,0 +1,13 @@
+# Oak Lawn, IL Rent Calculator: How Much Can I Afford?
+
+> The typical rent in Oak Lawn, IL is $1,335. To keep it at 30% of income, you need about $53,400 a year; the median household makes $83,911.
+
+## Key figures
+
+1. What rent can I afford on $60,000 in Oak Lawn? $1,500 a month at 30% of income, above the typical rent.
+2. The typical rent in Oak Lawn, IL is $1,335. To keep it at 30% of income, you need about $53,400 a year; the median household makes $83,911.
+3. What salary do you need to rent in Oak Lawn? About $53,400 a year for the typical rent of $1,335.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent-calculator/oak-lawn-il](https://www.aptologia.com/us/rent-calculator/oak-lawn-il)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
